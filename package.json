@@ -1,0 +1,33 @@
+{
+  "name": "dsh-dora-cli-game-development",
+  "version": "1.0.1",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "description": "用 Dora SSR 开发 2D 小游戏，支持 TypeScript、Lua、截图预览和玩法自测。",
+  "author": "Xiaoyu-hub",
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "skills"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent-skills",
+    "game-development",
+    "2d-game",
+    "game-engine",
+    "typescript",
+    "lua",
+    "dora-ssr"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "repository": "github:Xiaoyu-hub/dsh-dora-cli-game-development"
+}
