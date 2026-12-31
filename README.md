@@ -1,16 +1,20 @@
 # Dora SSR 游戏开发
 
-在 DeepSeek Harness 中用中文描述玩法，让助手在本机 [Dora SSR](https://github.com/IppClub/Dora-SSR) 中创建游戏、运行预览并检查结果。支持修改已有项目。新项目默认使用 TypeScript，脚本由引擎编译为 Lua。
+用中文描述玩法，让 AI 在 [Dora SSR](https://github.com/IppClub/Dora-SSR) 中开发可试玩的 2D、3D 游戏。从快速验证创意到持续迭代已有项目，支持关卡设计、玩法实现、运行预览和调试。
+
+在 DeepSeek Harness 中，新项目默认使用 TypeScript，脚本由引擎编译为 Lua。已有项目沿用原语言和入口。
 
 ## 快速开始
 
 在 DSH 插件市场搜索 `dsh-dora-cli-game-development`，或从 [Releases](https://github.com/Xiaoyu-hub/dsh-dora-cli-game-development/releases/latest) 下载 TGZ 后在下载目录运行以下命令。将 `headless` 换成你使用的配置名，然后重新启动该配置。
 
 ```sh
-dsh plugin --profile headless add ./dsh-dora-cli-game-development-1.0.1.tgz
+dsh plugin --profile headless add ./dsh-dora-cli-game-development-1.0.2.tgz
 ```
 
-在新会话中直接输入以下需求。
+在新会话中任选一个创意开始。
+
+> 用 Dora 搭建一座 3D 迷宫，加入跟随镜头，收集三把钥匙就能打开出口。
 
 > 用 Dora SSR 做一个接星星小游戏。左右移动篮子，每接到一颗星加一分，60 秒后结算。加入重开按钮，运行后检查计分和重开，并给我看截图。
 
